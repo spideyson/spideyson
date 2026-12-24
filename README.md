@@ -1,16 +1,16 @@
-## Hi there 👋
+<div align="center">
+ 
 
-<!--
-**spideyson/spideyson** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+<p align="center"><a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=F7F7F7&width=435&lines=%22+cmon+peter...+cmon+spiderman...+%22" alt="Typing SVG" /></a>
+ <br>
+  <br>
+  
+<img align="center" src="https://i.postimg.cc/131PyjqS/image-2026-12-24-171729534.png">
+    <br>
+        <br>
+            <br>
+   
+<a href="https://axxolotl.straw.page"><img align="right" src="https://i.postimg.cc/85YQ9KGp/image-2026-12-24-171906794.png" width=250 alt="strawpage !"></a>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<a href="https://crmbccl.atabook.org"><img align="left" src="https://i.postimg.cc/7Lxk2JXh/image-2026-12-24-171826974.png" width=250 alt="ata !"></a>
